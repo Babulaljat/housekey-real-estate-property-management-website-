@@ -13,10 +13,10 @@ if(!isset($_SESSION['auser']))
 				<!-- Logo -->
                 <div class="header-left">
                     <a href="dashboard.php" class="logo">
-						<img src="assets/img/rsadmin.png" alt="Logo">
+						<img src="assets/img/House-Key.PNG" alt="Logo">
 					</a>
 					<a href="dashboard.php" class="logo logo-small">
-						<img src="assets/img/logo-small.png" alt="Logo" width="30" height="30">
+						<img src="assets/img/favicon.png" alt="Logo" width="30" height="30">
 					</a>
                 </div>
 				<!-- /Logo -->
@@ -82,18 +82,7 @@ if(!isset($_SESSION['auser']))
 								<a href="dashboard.php"><i class="fe fe-home"></i> <span>Dashboard</span></a>
 							</li>
 							
-							<!-- <li class="menu-title"> 
-								<span>Authentication</span>
-							</li>
-						
-							<li class="submenu">
-								<a href="#"><i class="fe fe-user"></i> <span> Authentication </span> <span class="menu-arrow"></span></a>
-								<ul style="display: none;">
-									<li><a href="index.php"> Login </a></li>
-									<li><a href="register.php"> Register </a></li>
-									
-								</ul>
-							</li> -->
+
 							<li class="menu-title"> 
 								<span>All Users</span>
 							</li>
@@ -128,6 +117,17 @@ if(!isset($_SESSION['auser']))
 								<ul style="display: none;">
 									<li><a href="propertyadd.php"> Add Property</a></li>
 									<li><a href="propertyview.php"> View Property </a></li>
+									
+								</ul>
+							</li>
+							<li class="menu-title"> 
+								<span>Category Manage</span>
+							</li>
+							<li class="submenu">
+								<a href="#"><i class="fe fe-gear"></i> <span> Categorys</span> <span class="menu-arrow"></span></a>
+								<ul style="display: none;">
+									<li><a href="categoryadd.php"> Add Category</a></li>
+									<li><a href="CategoryManage.php"> View Categorys </a></li>
 									
 								</ul>
 							</li>

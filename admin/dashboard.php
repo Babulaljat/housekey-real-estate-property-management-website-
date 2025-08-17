@@ -14,7 +14,7 @@ if(!isset($_SESSION['auser']))
 <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=0">
-        <title>Ventura - Dashboard</title>
+        <title>House Key - Dashboard</title>
 		
 		<!-- Favicon -->
         <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.png">
@@ -266,6 +266,30 @@ if(!isset($_SESSION['auser']))
 								<div class="card-body">
 									<div class="dash-widget-header">
 										<span class="dash-widget-icon bg-success">
+											<i class="fe fe-home"></i>
+										</span>
+										
+									</div>
+									<div class="dash-widget-info">
+										
+									<h3><?php $sql = "SELECT * FROM property where type = 'Farm-house'";
+										$query = $con->query($sql);
+										echo "$query->num_rows";?></h3>
+										
+										<h6 class="text-muted">No. of Farm Houses</h6>
+										<div class="progress progress-sm">
+											<div class="progress-bar bg-info w-50"></div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="col-xl-3 col-sm-6 col-12">
+							<div class="card">
+								<div class="card-body">
+									<div class="dash-widget-header">
+										<span class="dash-widget-icon bg-success">
 											<i class="fe fe-quote-left"></i>
 										</span>
 										
@@ -278,12 +302,12 @@ if(!isset($_SESSION['auser']))
 										
 										<h6 class="text-muted">On Sale</h6>
 										<div class="progress progress-sm">
-											<div class="progress-bar bg-info w-50"></div>
+											<div class="progress-bar bg-info w-50"></div>	
 										</div>
-									</div>
-								</div>
-							</div>
-						</div>
+									</div>	
+								</div>	
+							</div>	
+						</div>	
 
 						<div class="col-xl-3 col-sm-6 col-12">
 							<div class="card">

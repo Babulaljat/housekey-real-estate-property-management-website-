@@ -4,29 +4,33 @@
 	$error="";
 	if(isset($_POST['login']))
 	{
-		$user=$_REQUEST['user'];
-		$pass=$_REQUEST['pass'];
-		$pass= sha1($pass);
-		
+		$user = $_POST['user'];
+		$pass = $_POST['pass'];
+
 		if(!empty($user) && !empty($pass))
 		{
-			$query = "SELECT auser, apass FROM admin WHERE auser='$user' AND apass='$pass'";
-			$result = mysqli_query($con,$query)or die(mysqli_error());
-			$num_row = mysqli_num_rows($result);
-			$row=mysqli_fetch_array($result);
-			if( $num_row ==1 )
+			// Prepared statement
+			$stmt = $con->prepare("SELECT auser, apass FROM admin WHERE auser = ?");
+			$stmt->bind_param("s", $user);
+			$stmt->execute();
+			$result = $stmt->get_result();
+
+			if($row = $result->fetch_assoc())
 			{
-				$_SESSION['auser']=$user;
-				header("Location: dashboard.php");
+				// verify hashed password (replace sha1 with password_hash in DB)
+				if(password_verify($pass, $row['apass'])){
+					$_SESSION['auser'] = $row['auser'];
+					header("Location: dashboard.php");
+					exit();
+				}
+				else{
+					$error = '* Invalid User Name and Password';
+				}
+			}else{
+				$error = '* Invalid User Name and Password';
 			}
-			else
-			{
-				$error='* Invalid User Name and Password';
-			}
-		}else{
-			$error="* Please Fill all the Fileds!";
 		}
-		
+				
 	}   
 ?>
 <!DOCTYPE html>

@@ -108,7 +108,52 @@ include("config.php");
             </div>
         </div>
         <!--	About Our Company -->        
-        
+                
+        <!--	Text Block One
+		======================================================-->
+        <div class="full-row bg-gray">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12"> 
+                        <h2 class="text-secondary double-down-line text-center mb-5">What We Do</h2></div>
+                </div>
+                <div class="text-box-one">
+                    <div class="row">
+                        <div class="col-lg-3 col-md-6">
+                            <div class="p-4 text-center hover-bg-white hover-shadow rounded mb-4 transation-3s"> 
+								<i class="flaticon-rent text-success flat-medium" aria-hidden="true"></i>
+                                <h5 class="text-secondary hover-text-success py-3 m-0"><a href="#">Selling Service</a></h5>
+                                <p>This is a dummy text for filling out spaces. Just some random words...</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="p-4 text-center hover-bg-white hover-shadow rounded mb-4 transation-3s"> 
+								<i class="flaticon-for-rent text-success flat-medium" aria-hidden="true"></i>
+                                <h5 class="text-secondary hover-text-success py-3 m-0"><a href="#">Rental Service</a></h5>
+                                <p>This is a dummy text for filling out spaces. Just some random words...</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="p-4 text-center hover-bg-white hover-shadow rounded mb-4 transation-3s"> 
+								<i class="flaticon-list text-success flat-medium" aria-hidden="true"></i>
+                                <h5 class="text-secondary hover-text-success py-3 m-0"><a href="#">Property Listing</a></h5>
+                                <p>This is a dummy text for filling out spaces. Just some random words...</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="p-4 text-center hover-bg-white hover-shadow rounded mb-4 transation-3s"> 
+								<i class="flaticon-diagram text-success flat-medium" aria-hidden="true"></i>
+                                <h5 class="text-secondary hover-text-success py-3 m-0"><a href="#">Legal Investment</a></h5>
+                                <p>This is a dummy text for filling out spaces. Just some random words...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+		<!-----  Our Services  ---->
+		
+
        <!--	Footer   start-->
 		<?php include("include/footer.php");?>
 		<!--	Footer   start-->
